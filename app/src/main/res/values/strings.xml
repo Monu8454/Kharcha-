@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">Kharcha Book</string>
+
+    <!-- Navigation -->
+    <string name="nav_hisaab">Hisaab</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_budget">Setting</string>
+
+    <!-- Common -->
+    <string name="action_add">Naya</string>
+    <string name="action_save">Save Karein</string>
+    <string name="action_update">Update Karein</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_undo">Wapas Layein</string>
+    <string name="action_clear_all">Sab Delete Karein</string>
+    <string name="action_search">Khojein</string>
+    <string name="action_close_search">Search Band Karein</string>
+    <string name="action_today">Aaj</string>
+
+    <!-- Labels -->
+    <string name="label_balance">Bacha Hua</string>
+    <string name="label_income">Aamdani</string>
+    <string name="label_expense">Kharcha</string>
+    <string name="label_all">Sab</string>
+    <string name="label_monthly_budget">Mahine ka Budget</string>
+    <string name="label_budget_used">Kharcha hua</string>
+    <string name="label_budget_left">Bacha</string>
+    <string name="label_budget_exceeded">Limit se zyada</string>
+    <string name="label_budget_not_set">Abhi budget set nahi hai</string>
+    <string name="label_entries">Entries</string>
+    <string name="label_amount">Rakam (₹)</string>
+    <string name="label_category">Category chunein</string>
+    <string name="label_payment_mode">Payment ka tarika</string>
+    <string name="label_note">Note (optional)</string>
+    <string name="label_note_hint">Jaise: Sabzi mandi, Chai-nashta</string>
+    <string name="label_date">Tareekh</string>
+    <string name="label_search_hint">Note ya category khojein...</string>
+
+    <!-- Entry sheet -->
+    <string name="sheet_title_add">Nayi Entry Jodein</string>
+    <string name="sheet_title_edit">Entry Badlein</string>
+    <string name="error_invalid_amount">Kripya sahi rakam dalein (0 se zyada)</string>
+
+    <!-- Empty states -->
+    <string name="empty_title">Abhi koi hisaab nahi hai</string>
+    <string name="empty_subtitle">Is mahine ka pehla kharcha ya aamdani jodkar apna hisaab shuru karein.</string>
+    <string name="empty_search_title">Kuch nahi mila</string>
+    <string name="empty_search_subtitle">Doosra shabd ya filter try karein.</string>
+    <string name="empty_cta">Pehli Entry Jodein</string>
+    <string name="empty_report_title">Report dekhne ke liye kharcha jodein</string>
+    <string name="empty_report_subtitle">Jab aap is mahine ka kharcha darj karenge, toh yahan chart aur breakdown dikhega.</string>
+
+    <!-- Report -->
+    <string name="report_breakdown_title">Category ke hisaab se</string>
+    <string name="report_comparison_title">Aamdani vs Kharcha</string>
+    <string name="report_payment_title">Payment mode ke hisaab se</string>
+    <string name="report_total_expense">Kul Kharcha</string>
+    <string name="report_savings_rate">Bachat</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Budget aur Setting</string>
+    <string name="settings_budget_card_title">Mahine ki Kharcha Limit</string>
+    <string name="settings_budget_card_desc">Apna monthly budget set karein taaki kharcha zyada hone par alert mil sake.</string>
+    <string name="settings_budget_hint">Jaise: 15000</string>
+    <string name="settings_budget_remove">Budget Hatayein</string>
+    <string name="settings_lifetime_title">Kul Hisaab (All Time)</string>
+    <string name="settings_storage_title">Local Storage</string>
+    <string name="settings_storage_desc">Aapka saara data sirf is phone par safely saved hai. Bina internet ke bhi bilkul kaam karta hai.</string>
+    <string name="settings_danger_title">Data Safai</string>
+    <string name="settings_danger_desc">Saari kharcha aur aamdani entries hamesha ke liye delete ho jayengi.</string>
+    <string name="dialog_clear_title">Saara data delete karein?</string>
+    <string name="dialog_clear_desc">Iske baad aapki saari entries wapas nahi aa sakengi.</string>
+
+    <!-- Feedback -->
+    <string name="msg_entry_added">Entry save ho gayi</string>
+    <string name="msg_entry_updated">Entry update ho gayi</string>
+    <string name="msg_entry_deleted">Entry delete hui</string>
+    <string name="msg_budget_saved">Monthly budget save ho gaya</string>
+    <string name="msg_budget_cleared">Budget hata diya gaya</string>
+    <string name="msg_all_cleared">Saara data clear ho gaya</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_prev_month">Pichla mahina</string>
+    <string name="cd_next_month">Agla mahina</string>
+    <string name="cd_empty_illustration">Kharcha book khali hai</string>
+    <string name="cd_delete_entry">Entry delete karein</string>
+    <string name="cd_edit_entry">Entry edit karein</string>
+    <string name="cd_add_entry">Naya kharcha ya aamdani jodein</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Kharcha Book",
+  "description": "Apne roz ke kharche aur aamdani ka aasaan hisaab-kitab aur monthly summary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
